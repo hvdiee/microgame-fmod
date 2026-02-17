@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{a74212ca-6083-40f6-b3f4-89bfbe8d7a95}">
+		<property name="assetPath">
+			<value>enemy_death2.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>1</value>
+		</property>
+		<property name="length">
+			<value>1</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{776506f7-ce53-462c-b890-82be9a1f342d}</destination>
+		</relationship>
+	</object>
+</objects>

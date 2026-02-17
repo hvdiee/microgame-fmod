@@ -1,0 +1,175 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\unity\\zadania\\zadanie 1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{13DB3616-B8BE-F0A5-09EA-3AB17570996A}|Assembly-CSharp.csproj|c:\\unity\\zadania\\zadanie 1\\assets\\scripts\\mechanics\\tokeninstance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13DB3616-B8BE-F0A5-09EA-3AB17570996A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mechanics\\tokeninstance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13DB3616-B8BE-F0A5-09EA-3AB17570996A}|Assembly-CSharp.csproj|c:\\unity\\zadania\\zadanie 1\\assets\\scripts\\gameplay\\enemydeath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13DB3616-B8BE-F0A5-09EA-3AB17570996A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gameplay\\enemydeath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13DB3616-B8BE-F0A5-09EA-3AB17570996A}|Assembly-CSharp.csproj|c:\\unity\\zadania\\zadanie 1\\assets\\scripts\\mechanics\\enemycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13DB3616-B8BE-F0A5-09EA-3AB17570996A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mechanics\\enemycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13DB3616-B8BE-F0A5-09EA-3AB17570996A}|Assembly-CSharp.csproj|c:\\unity\\zadania\\zadanie 1\\assets\\scripts\\mechanics\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13DB3616-B8BE-F0A5-09EA-3AB17570996A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mechanics\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13DB3616-B8BE-F0A5-09EA-3AB17570996A}|Assembly-CSharp.csproj|C:\\unity\\zadania\\zadanie 1\\assets\\scripts\\gameplay\\playerdeath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13DB3616-B8BE-F0A5-09EA-3AB17570996A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gameplay\\playerdeath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13DB3616-B8BE-F0A5-09EA-3AB17570996A}|Assembly-CSharp.csproj|c:\\unity\\zadania\\zadanie 1\\assets\\scripts\\mechanics\\patrolpath.mover.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13DB3616-B8BE-F0A5-09EA-3AB17570996A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mechanics\\patrolpath.mover.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13DB3616-B8BE-F0A5-09EA-3AB17570996A}|Assembly-CSharp.csproj|c:\\unity\\zadania\\zadanie 1\\assets\\scripts\\mechanics\\tokencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13DB3616-B8BE-F0A5-09EA-3AB17570996A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mechanics\\tokencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13DB3616-B8BE-F0A5-09EA-3AB17570996A}|Assembly-CSharp.csproj|C:\\unity\\zadania\\zadanie 1\\assets\\scripts\\gameplay\\playerjumped.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13DB3616-B8BE-F0A5-09EA-3AB17570996A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gameplay\\playerjumped.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13DB3616-B8BE-F0A5-09EA-3AB17570996A}|Assembly-CSharp.csproj|C:\\unity\\zadania\\zadanie 1\\assets\\scripts\\gameplay\\playerspawn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13DB3616-B8BE-F0A5-09EA-3AB17570996A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gameplay\\playerspawn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EnemyController.cs",
+              "DocumentMoniker": "C:\\unity\\zadania\\zadanie 1\\Assets\\Scripts\\Mechanics\\EnemyController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Mechanics\\EnemyController.cs",
+              "ToolTip": "C:\\unity\\zadania\\zadanie 1\\Assets\\Scripts\\Mechanics\\EnemyController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Mechanics\\EnemyController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwBAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T20:52:24.997Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PatrolPath.Mover.cs",
+              "DocumentMoniker": "C:\\unity\\zadania\\zadanie 1\\Assets\\Scripts\\Mechanics\\PatrolPath.Mover.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Mechanics\\PatrolPath.Mover.cs",
+              "ToolTip": "C:\\unity\\zadania\\zadanie 1\\Assets\\Scripts\\Mechanics\\PatrolPath.Mover.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Mechanics\\PatrolPath.Mover.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T21:05:57.699Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TokenInstance.cs",
+              "DocumentMoniker": "C:\\unity\\zadania\\zadanie 1\\Assets\\Scripts\\Mechanics\\TokenInstance.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Mechanics\\TokenInstance.cs",
+              "ToolTip": "C:\\unity\\zadania\\zadanie 1\\Assets\\Scripts\\Mechanics\\TokenInstance.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Mechanics\\TokenInstance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T21:44:28.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TokenController.cs",
+              "DocumentMoniker": "C:\\unity\\zadania\\zadanie 1\\Assets\\Scripts\\Mechanics\\TokenController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Mechanics\\TokenController.cs",
+              "ToolTip": "C:\\unity\\zadania\\zadanie 1\\Assets\\Scripts\\Mechanics\\TokenController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Mechanics\\TokenController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T21:31:27.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EnemyDeath.cs",
+              "DocumentMoniker": "C:\\unity\\zadania\\zadanie 1\\Assets\\Scripts\\Gameplay\\EnemyDeath.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Gameplay\\EnemyDeath.cs",
+              "ToolTip": "C:\\unity\\zadania\\zadanie 1\\Assets\\Scripts\\Gameplay\\EnemyDeath.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Gameplay\\EnemyDeath.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwCEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T21:14:31.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PlayerDeath.cs",
+              "DocumentMoniker": "C:\\unity\\zadania\\zadanie 1\\Assets\\Scripts\\Gameplay\\PlayerDeath.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Gameplay\\PlayerDeath.cs",
+              "ToolTip": "C:\\unity\\zadania\\zadanie 1\\Assets\\Scripts\\Gameplay\\PlayerDeath.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Gameplay\\PlayerDeath.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAABwAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T18:21:49.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PlayerJumped.cs",
+              "DocumentMoniker": "C:\\unity\\zadania\\zadanie 1\\Assets\\Scripts\\Gameplay\\PlayerJumped.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Gameplay\\PlayerJumped.cs",
+              "ToolTip": "C:\\unity\\zadania\\zadanie 1\\Assets\\Scripts\\Gameplay\\PlayerJumped.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Gameplay\\PlayerJumped.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T18:21:34.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "C:\\unity\\zadania\\zadanie 1\\Assets\\Scripts\\Mechanics\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Mechanics\\PlayerController.cs",
+              "ToolTip": "C:\\unity\\zadania\\zadanie 1\\Assets\\Scripts\\Mechanics\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Mechanics\\PlayerController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T18:16:54.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PlayerSpawn.cs",
+              "DocumentMoniker": "C:\\unity\\zadania\\zadanie 1\\Assets\\Scripts\\Gameplay\\PlayerSpawn.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Gameplay\\PlayerSpawn.cs",
+              "ToolTip": "C:\\unity\\zadania\\zadanie 1\\Assets\\Scripts\\Gameplay\\PlayerSpawn.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Gameplay\\PlayerSpawn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T18:20:57.557Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
